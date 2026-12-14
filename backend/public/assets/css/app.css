@@ -1,0 +1,292 @@
+.page > h1 {
+    font-family: var(--font-hand);
+    font-weight: 700;
+    font-size: 34px;
+    letter-spacing: .04em;
+    line-height: 1.15;
+    margin: 0;
+}
+
+.page > h2 {
+    font-family: var(--font-hand);
+    font-weight: 700;
+    font-size: 26px;
+    letter-spacing: .05em;
+    margin: 0;
+}
+
+.page > p {
+    margin: 0;
+    font-size: 13.5px;
+    font-weight: 600;
+    color: var(--ink-soft);
+}
+
+.page > section,
+.page > form,
+.page > article,
+.page > fieldset {
+    background: var(--cream2);
+    border: var(--bw) solid var(--line);
+    border-radius: 20px;
+    padding: 18px 20px;
+    box-shadow: 3px 5px 0 var(--line);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.page section > h2,
+.page form > h2 {
+    font-family: var(--font-hand);
+    font-weight: 700;
+    font-size: 24px;
+    letter-spacing: .05em;
+    margin: 0;
+    padding-bottom: 8px;
+    border-bottom: 2px dashed rgba(91, 123, 88, .35);
+}
+
+.page section > h3,
+.page article > h3 {
+    margin: 0;
+    font-size: 15px;
+    font-weight: 800;
+}
+
+.page section article {
+    background: rgba(255, 255, 255, .45);
+    border: 2px solid var(--line);
+    border-radius: 14px;
+    padding: 12px 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.page section article h2,
+.page section article h3 {
+    margin: 0;
+}
+
+.page section article p {
+    margin: 0;
+}
+
+.page a {
+    color: var(--coral-d);
+    font-weight: 800;
+}
+
+.page a:hover {
+    text-decoration: underline;
+}
+
+.page form {
+    gap: 12px;
+}
+
+.page form label {
+    display: grid;
+    gap: 4px;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.page form label:has(input[type="checkbox"]),
+.page form label:has(input[type="radio"]) {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.page input:not([type="checkbox"]):not([type="radio"]):not([type="file"]),
+.page select,
+.page textarea {
+    width: 100%;
+    border: 2px solid var(--line);
+    border-radius: 12px;
+    background: var(--cream2);
+    color: var(--ink);
+    font: inherit;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 8px 12px;
+    outline: 0;
+    transition: box-shadow .2s, background .2s;
+}
+
+.page input[type="file"] {
+    width: 100%;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.page input:focus,
+.page select:focus,
+.page textarea:focus {
+    background: #fff;
+    box-shadow: 0 0 0 4px rgba(238, 143, 132, .3);
+}
+
+.page textarea {
+    min-height: 90px;
+    resize: vertical;
+    line-height: 1.45;
+}
+
+.page select[multiple] {
+    min-height: 110px;
+}
+
+.page button:not(.nbtn) {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    font-family: var(--font-hand);
+    font-weight: 700;
+    font-size: 18px;
+    letter-spacing: .07em;
+    padding: 7px 22px;
+    border: var(--bw) solid var(--line);
+    border-radius: 999px;
+    background: #d3e6bd;
+    color: var(--ink);
+    box-shadow: 0 4px 0 var(--line);
+    transition: transform .15s, box-shadow .15s, background .2s;
+    line-height: 1.25;
+    cursor: pointer;
+    align-self: flex-start;
+}
+
+.page button:not(.nbtn):hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 0 var(--line);
+}
+
+.page button:not(.nbtn):active {
+    transform: translateY(3px);
+    box-shadow: 0 1px 0 var(--line);
+}
+
+.page fieldset {
+    border: 2px dashed var(--line);
+    border-radius: 14px;
+    padding: 12px 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.page fieldset legend {
+    padding: 0 6px;
+    font-family: var(--font-hand);
+    font-weight: 700;
+    font-size: 18px;
+}
+
+.page ul,
+.page ol {
+    margin: 0;
+    padding-left: 20px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.page .auth {
+    background: transparent;
+    border: 0;
+    box-shadow: none;
+    padding: 0;
+    display: grid;
+    grid-template-columns: 1.15fr .85fr;
+    gap: 30px;
+    align-items: center;
+    flex: 1;
+}
+
+.page .auth > .left h1 {
+    font-family: var(--font-hand);
+    font-weight: 700;
+    font-size: 46px;
+    letter-spacing: .04em;
+    line-height: 1.1;
+    margin: 0;
+}
+
+.page .auth > .left .tagline {
+    font-family: var(--font-hand);
+    font-weight: 700;
+    font-size: 21px;
+    letter-spacing: .09em;
+    color: var(--ink-soft);
+    margin: 4px 0 18px;
+}
+
+.page .auth > .left {
+    text-align: center;
+}
+
+.page .auth > form.card {
+    padding: 22px 24px 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.page .auth form.card label:has(input[type="checkbox"]) {
+    font-weight: 700;
+}
+
+.toast.error {
+    background: var(--pink);
+}
+
+[role="alert"] {
+    background: var(--pink);
+    border: 2px solid var(--line);
+    border-radius: 14px;
+    padding: 10px 14px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+[role="alert"] ul {
+    margin: 0;
+    padding-left: 18px;
+}
+
+@media (max-width: 820px) {
+    .page .auth {
+        grid-template-columns: 1fr;
+    }
+}
+
+button[disabled] {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+.toast-stack {
+    position: fixed;
+    left: 50%;
+    bottom: 34px;
+    z-index: 60;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    pointer-events: none;
+}
+
+.toast-stack .toast {
+    position: static;
+    transform: none;
+    opacity: 1;
+}
+
+.toast-stack .toast:not(.show) {
+    opacity: 0;
+}
