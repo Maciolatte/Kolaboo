@@ -21,7 +21,8 @@ Kolaboo membantu mahasiswa menemukan peran yang sesuai dengan skill, minat, peng
 - Laravel 13 (PHP 8.3+)
 - Blade + CSS/JavaScript statis
 - Laravel Sanctum (session-cookie, same-origin)
-- SQLite untuk development, siap dipindahkan ke MySQL/MariaDB
+- SQLite untuk development lokal, MySQL untuk production
+- Docker (PHP 8.3 Apache) untuk deployment
 
 ## Struktur
 
@@ -80,6 +81,14 @@ cd backend
 php artisan test
 ```
 
+CI GitHub Actions menjalankan test otomatis pada setiap push/PR ke `main` (`.github/workflows/tests.yml`).
+
+## Deployment
+
+Production memakai Docker (`backend/Dockerfile`) dengan PHP 8.3 Apache dan MySQL. Target deploy yang direkomendasikan: **Railway Free + MySQL** dengan biaya Rp0 selama guardrail biaya diikuti.
+
+Panduan lengkap ada di [dokumentasi deployment](docs/deployment.md).
+
 ## API
 
 - `GET /api/roles/recommendations`
@@ -95,6 +104,9 @@ Detail ada di [dokumentasi API](docs/api-documentation.md).
 - [Dokumentasi API](docs/api-documentation.md)
 - [User flow dan aturan bisnis](docs/user-flows.md)
 - [Audit frontend dan pemetaan halaman](docs/frontend-audit.md)
+- [Deployment, backup, rollback, dan guardrail biaya](docs/deployment.md)
+- [Security checklist](docs/security-checklist.md)
+- [Test report Fase 6](docs/test-report.md)
 - [Laporan proyek](docs/Kolaboo_Laporan.pdf)
 
 ## Catatan

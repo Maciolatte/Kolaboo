@@ -2,11 +2,11 @@
 
 use App\Http\Controllers\Api\MatchingController;
 use App\Http\Controllers\Api\ProjectFavoriteController;
-use Illuminate\Http\Request;
+use App\Http\Controllers\Api\UserController;
 use Illuminate\Support\Facades\Route;
 
 Route::middleware('auth:sanctum')->group(function () {
-    Route::get('/user', fn (Request $request) => $request->user());
+    Route::get('/user', [UserController::class, 'show']);
 
     Route::get('/roles/recommendations', [MatchingController::class, 'roles']);
     Route::get('/projects/{project:slug}/matches', [MatchingController::class, 'team']);
